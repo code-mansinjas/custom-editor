@@ -22,20 +22,20 @@ export default function ContextMenu({ x, y, onVertical, onHorizontal, onDelete, 
         >
             <button 
                 className="block w-full p-2 hover:bg-gray-100 text-left"
-                onClick={(e) => handleClick(onVertical)}
+                onClick={() => handleClick(onVertical)}
             >
                 Split Vertical
             </button>
             <button 
                 className="block w-full p-2 hover:bg-gray-100 text-left"
-                onClick={(e) => handleClick(onHorizontal)}
+                onClick={() => handleClick(onHorizontal)}
             >
                 Split Horizontal
             </button>
             {onDelete && (
                 <button 
                     className="block w-full p-2 text-red-600 hover:bg-red-50 text-left"
-                    onClick={(e) => handleClick(onDelete)}
+                    onClick={() => handleClick(() => {})}
                 >
                     Delete Container
                 </button>

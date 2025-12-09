@@ -77,7 +77,7 @@ export default function ContainerView({ node, updateLayout, onDelete, isRoot = f
         e.preventDefault();
     };
 
-    const handleTextEdit = (e: React.MouseEvent) => {
+    const handleTextEdit = () => {
         if (node.content?.type !== "text") return;
         const newText = prompt("Enter text:", node.content.text);
         if (newText !== null) {
